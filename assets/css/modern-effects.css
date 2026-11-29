@@ -1,0 +1,12 @@
+/* Effets modernes : couche progressive, sans dépendance */
+@media (prefers-reduced-motion: no-preference) {
+.modern-reveal {opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.modern-reveal.is-visible {opacity:1;transform:none}
+.modern-tilt {transform:perspective(1000px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .28s ease,box-shadow .28s ease}
+.modern-glow {position:relative;isolation:isolate;overflow:hidden}
+.modern-glow::after {content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;transition:opacity .3s ease;background:radial-gradient(280px circle at var(--glow-x,50%) var(--glow-y,50%),rgba(56,189,248,.15),transparent 75%)}
+.modern-glow:hover::after {opacity:1}
+.modern-glow > * {position:relative;z-index:1}
+}
+@media (prefers-reduced-motion: reduce) {.modern-reveal{opacity:1!important;transform:none!important}.modern-tilt{transform:none!important}.modern-glow::after{display:none!important}}
+@media (hover:none),(pointer:coarse) {.modern-tilt{transform:none!important}.modern-glow::after{display:none!important}}

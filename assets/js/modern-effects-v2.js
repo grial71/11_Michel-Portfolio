@@ -1,0 +1,7 @@
+/* V2 — enhancement progressif : animations visibles sur mobile */
+(()=>{'use strict';const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;document.body.classList.add('fx-v2');if(reduced)return;
+const hero=document.querySelector('.hero');if(hero){const title=hero.querySelector('h1');if(title)title.classList.add('fx-highlight')}
+const cards=[...document.querySelectorAll('.project-card,.service-card,.featured-video-card,.event-card')];cards.forEach(c=>c.classList.add('fx-card'));
+const targets=[...document.querySelectorAll('main section .section-head,main section .section-header,main section .project-card,main section .service-card,main section .featured-video-card,main section .event-card')];if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fx-visible');obs.unobserve(e.target)}}),{threshold:.04,rootMargin:'0px 0px -15px 0px'});targets.forEach(e=>{e.classList.add('fx-reveal');obs.observe(e)});}
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){cards.forEach(card=>card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.setProperty('--fx-x',((e.clientX-r.left)/r.width*100)+'%');card.style.setProperty('--fx-y',((e.clientY-r.top)/r.height*100)+'%')},{passive:true}))}
+})();
