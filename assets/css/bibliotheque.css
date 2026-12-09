@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f5f6ff;
+  background: #0e162a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 75% 6%, #292553, transparent 35rem), #0e162a; }
+h1, h2, p { margin: 0; }
+a { color: #e7eaff; text-underline-offset: .25em; }
+a:focus-visible { outline: 3px solid #ffc981; outline-offset: 4px; }
+.page { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+.masthead { border-bottom: 1px solid #414a69; }
+.masthead-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; padding-block: .9rem; }
+.brand { display: inline-flex; gap: .65rem; align-items: center; font-weight: 750; text-decoration: none; }
+.brand img { object-fit: contain; }
+.back, .offer-link { display: inline-flex; align-items: center; min-height: 44px; }
+.intro { padding-block: clamp(2.5rem, 8vw, 6rem) 2rem; }
+.eyebrow { color: #ffd297; font-weight: 700; text-transform: uppercase; letter-spacing: .15em; font-size: .85rem; }
+h1 { margin-block: .45rem .8rem; font-size: clamp(2.3rem, 7vw, 4.8rem); line-height: 1.05; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.intro > p:last-child { max-width: 39rem; color: #d3dbef; line-height: 1.65; }
+.books { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; padding: 0; margin: 0; list-style: none; }
+.book, .notice { border: 1px solid #4d587b; border-radius: 1rem; background: #182440; padding: 1.2rem; }
+.book { display: grid; align-content: start; gap: .7rem; }
+.book img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #111a33; border-radius: .65rem; }
+.book p, .notice { color: #d3dbef; }
+.offer-link { width: fit-content; padding: .5rem .85rem; background: #e0e5ff; color: #182440; border-radius: .55rem; font-weight: 750; }
+.footer { display: flex; gap: .75rem 1.25rem; flex-wrap: wrap; margin-block: 3rem 0; padding-block: 1.25rem; font-size: .875rem; border-top: 1px solid #414a69; }
+.price { font-size: 1.2rem; font-weight: 750; }
