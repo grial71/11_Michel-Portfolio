@@ -456,6 +456,25 @@
           <small>Vidéo de ma visite disponible</small>
         </div>
       </article>
+      <article class="event-card" id="recital-luciernagas-2026" aria-labelledby="recital-luciernagas-2026-titre">
+        <div class="event-date" aria-label="8 décembre 2026">
+          <span>DÉC</span>
+          <strong>08</strong>
+          <small>2026</small>
+        </div>
+        <div class="event-content">
+          <div class="event-meta">
+            <span>Replay en espagnol · vidéo publiée le <time datetime="2026-12-08">8 décembre 2026</time></span>
+          </div>
+          <h3 id="recital-luciernagas-2026-titre">D’Annobón à l’Amérique latine : Francisco Ballovera Estrada au récital Luciérnagas</h3>
+          <p>Pour le récital de Noël du collectif Luciérnagas, Francisco Ballovera Estrada, poète originaire d’Annobón (Guinée équatoriale), présente son parcours et lit deux de ses poèmes : « La úlcera perpetua » et « El bolígrafo ».</p>
+          <div class="event-links">
+            <a class="event-link-primary" href="https://www.youtube.com/watch?v=KYvCem3tn4s&amp;t=2459s" target="_blank" rel="noopener noreferrer">Écouter Francisco (environ 4 min) ↗</a>
+            <a href="https://www.youtube.com/watch?v=KYvCem3tn4s" target="_blank" rel="noopener noreferrer">Voir le récital complet ↗</a>
+          </div>
+        </div>
+        <div class="event-badge"><span>Replay</span><small>Collectif Luciérnagas</small></div>
+      </article>
     </div>
   </section>
 
@@ -492,7 +511,7 @@
           const month=monthMap[normalize(m[2])];
           if(month!==undefined) date=new Date(Number(m[3]),month,Number(m[1]));
         }
-        const id='evenement-'+String(i+1).padStart(2,'0');
+        const id=card.id || 'evenement-'+String(i+1).padStart(2,'0');
         card.id=id;
         return {card,title,date,dateLabel,id,text:normalize(card.textContent)};
       });
