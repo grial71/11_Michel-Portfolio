@@ -260,7 +260,18 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
     </style>
 </noscript>
 <link href="assets/css/premium-v3.css" rel="stylesheet"/><link href="assets/css/conformite-v3.css" rel="stylesheet"/><meta content="googleTranslateElementInit" name="v3-google-translate-callback"/>  <link rel="stylesheet" href="assets/css/modern-effects.css?v=1">
-<link rel="stylesheet" href="assets/css/modern-effects-v2.css?v=2">\n</head>
+<link rel="stylesheet" href="assets/css/modern-effects-v2.css?v=2">\n<style id="accueil-clip-style">
+  #accueil .hero-visual{min-width:0}
+  #accueil .accueil-clip{grid-column:1/-1;min-width:0;width:100%;margin:0 0 .45rem}
+  #accueil .accueil-clip-frame{isolation:isolate;overflow:hidden;border:1px solid #799395;border-radius:clamp(12px,2vw,22px);background:#142c35;box-shadow:0 16px 38px #091c245c}
+  #accueil .accueil-clip video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;opacity:1!important;filter:none!important;mix-blend-mode:normal!important}
+  #accueil .accueil-clip-caption{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap;margin-top:.4rem;color:#f1f6f7;font-size:.875rem;line-height:1.45}
+  #accueil .accueil-clip-caption a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+  #accueil .accueil-clip-toggle{min-height:44px;padding:.32rem .75rem;border-radius:.65rem;border:1px solid #aebfc2;background:#183642;color:#fff;cursor:pointer;font:inherit;font-weight:650}
+  #accueil .accueil-clip-toggle[hidden]{display:none}
+  #accueil .accueil-clip-toggle:focus-visible,#accueil .accueil-clip-caption a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+</style>
+</head>
 <body class="premium-v3 premium-accueil nuit-numerique">
 <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 <div aria-hidden="true" class="site-bg"></div>
@@ -330,6 +341,17 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
 </div>
 </div>
 <div class="hero-visual">
+<figure class="accueil-clip">
+<div class="accueil-clip-frame">
+<video id="accueil-clip-video" width="960" height="540" muted loop playsinline controls preload="none" poster="assets/images/accueil-apprendre-clavier.webp" aria-label="Des mains tapent sur un clavier d’ordinateur portable">
+<source src="assets/videos/accueil-apprendre-clavier.mp4" type="video/mp4"/>
+</video>
+</div>
+<figcaption class="accueil-clip-caption">
+<a href="https://www.pexels.com/video/an-elderly-person-typing-on-a-laptop-9058047/" target="_blank" rel="noopener noreferrer">Vidéo d’illustration : SHVETS production / Pexels</a>
+<button id="accueil-clip-toggle" class="accueil-clip-toggle" aria-controls="accueil-clip-video" type="button" hidden>Lire la vidéo</button>
+</figcaption>
+</figure>
 <div class="portrait-card">
 <div class="portrait-wrap">
 <img alt="Portrait professionnel de Michel Quinones" fetchpriority="high" height="640" src="assets/images/michel-quinones.webp" width="640"/>
@@ -1295,5 +1317,25 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
 <script defer="" src="assets/js/event-alert-global.js"></script>
 <script defer="" src="assets/js/conformite-v3.js"></script><script defer src="assets/js/metricool-consent.js"></script>
   <script src="assets/js/modern-effects.js?v=1" defer></script>
-<script src="assets/js/modern-effects-v2.js?v=2" defer></script>\n</body>
+<script src="assets/js/modern-effects-v2.js?v=2" defer></script>\n<script id="accueil-clip-script">
+(function () {
+  const video = document.getElementById('accueil-clip-video');
+  const toggle = document.getElementById('accueil-clip-toggle');
+  if (!video || !toggle) return;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const syncLabel = () => { toggle.textContent = video.paused ? 'Lire la vidéo' : 'Mettre en pause'; };
+  const play = () => { video.play().catch(syncLabel); };
+  video.muted = true;
+  video.controls = false;
+  toggle.hidden = false;
+  video.addEventListener('play', syncLabel);
+  video.addEventListener('pause', syncLabel);
+  video.addEventListener('error', () => { toggle.hidden = true; video.controls = true; });
+  toggle.addEventListener('click', () => { if (video.paused) play(); else video.pause(); });
+  reducedMotion.addEventListener?.('change', () => { if (reducedMotion.matches) video.pause(); });
+  if (!reducedMotion.matches && !navigator.connection?.saveData) play();
+  syncLabel();
+})();
+</script>
+</body>
 </html>
