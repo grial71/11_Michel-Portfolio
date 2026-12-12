@@ -1,0 +1,51 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Cherche dans Chrome, identifie le site d’origine et compare les informations."><link rel="canonical" href="https://www.lenumeriquevientavous.fr/cours-windows/atelier-04/"><title>Rechercher et vérifier | Le Numérique vient à vous</title>
+<style>
+:root{color-scheme:light;--green:#164f41;--ink:#122d28;--paper:#fff;--line:#cbd9d1;--mint:#e0f3e8}
+*{box-sizing:border-box}body{margin:0;background:#f4f2e9;color:var(--ink);font:1.13rem/1.58 system-ui,sans-serif}
+header,main,footer{max-width:950px;margin:auto;padding:1.3rem}header p,.eyebrow{margin:0;font-size:.81rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.03;margin:.4rem 0 1rem}h2,h3{line-height:1.2}
+a{color:var(--green)}nav{display:flex;flex-wrap:wrap;gap:.65rem}nav a,button{padding:.68rem .95rem;border:1px solid var(--green);border-radius:.7rem;background:var(--paper);color:var(--green);font:inherit;font-weight:700;cursor:pointer}button:disabled{opacity:.52;cursor:not-allowed}button:hover:not(:disabled),nav a:hover{background:var(--mint)}:focus-visible{outline:3px solid #9a5a08;outline-offset:3px}
+section{margin-bottom:1.6rem;border:1px solid var(--line);border-radius:1rem;background:var(--paper);padding:clamp(1rem,3vw,2rem)}section p{max-width:70ch}video{display:block;width:100%;border-radius:.8rem;background:#122d28}
+.lab{margin-top:1rem;padding:1rem;border-radius:.85rem;background:#eef5f0}.lab [hidden]{display:none!important}.lab p{margin-top:.6rem}summary{cursor:pointer;font-weight:720;color:var(--green);margin:.7rem 0}details{margin:.65rem 0}.sr{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.folder-area{position:relative;max-width:600px;padding:.7rem;background:#fff;border:1px solid var(--line);border-radius:.65rem;min-height:110px}.is-selected{background:#d7eaff!important;border-color:#246289!important}.folder,.kbd{display:inline-block}kbd{display:inline-block;border:1px solid #9baa9d;border-bottom-width:3px;border-radius:.4rem;padding:0 .45rem;background:#fff;font-size:.87em}label{font-weight:750;display:block;margin:.65rem 0 .25rem}textarea{width:100%;padding:.65rem;font:inherit;border:1px solid #627e6c;border-radius:.45rem;color:var(--ink);background:#fff;resize:vertical}.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0}.status{border-left:4px solid var(--green);padding:.5rem .75rem;min-height:2.6rem;background:white}.badge{display:inline-block;background:var(--mint);border-radius:2rem;padding:.2rem .7rem;font-size:.88rem;font-weight:750}
+.print-only{display:none}@media print{video,button,nav,.lab{display:none!important}.print-only{display:block}section{break-inside:avoid}body{font-size:11pt;background:#fff}}
+button,code{overflow-wrap:anywhere}button{max-width:100%}
+</style></head>
+<body>
+<header><p><a href="../">← Tous les ateliers Windows</a></p><p><a href="Formation_Windows_Cours_04.zip" download>Télécharger ce cours pour travailler hors connexion</a></p><p>Le Numérique vient à vous · Initiation Windows</p><h1>Rechercher<br>et vérifier</h1><p style="text-transform:none;letter-spacing:0;font-weight:500">Cours 4. Dans Chrome, trouve une information utile et vérifie qui la publie, où et quand.</p><nav aria-label="Sommaire"><a href="#video">Voir la vidéo</a><a href="#exercices">Faire les exercices</a><a href="#corrige">Vérifier</a></nav></header>
+<main>
+<section id="video"><span class="badge">Cours 4 · 23 min de pratique, hors vidéo</span><h2>Recherche sur Internet</h2><p><strong>Objectif :</strong> formuler une recherche, lire un résultat et vérifier le nom du site, le lieu et la date avant de retenir une information.</p>
+<video controls preload="metadata" playsinline aria-label="Vidéo du cours Rechercher et vérifier" src="media/04_Rechercher_et_verifier.mp4"></video>
+<details><summary>Lire le cours et la transcription</summary><ol id="transcription"></ol></details></section>
+<section id="exercices"><h2>23 minutes d’exercices</h2><h3>1. Simulation guidée dans Chrome · 5 min</h3><p>Tous les résultats de cette simulation sont fictifs et ne sont pas des liens. Fais le parcours avec les consignes, puis recommence de mémoire en expliquant tes choix à voix haute.</p>
+<div class="lab"><p class="status" id="status" role="status" aria-atomic="true"></p><div class="folder-area" id="pane"></div><p><button id="restart" type="button">Recommencer</button></p></div>
+<h3>2. Chercher dans Chrome · 8 min</h3>
+<ol><li>Ouvre un nouvel onglet. Dans la barre d’adresse, cherche les horaires d’une <strong>bibliothèque</strong> de ta commune avec les mots « nom de ta commune + bibliothèque + horaires ». Si nécessaire, précise le quartier ou le nom du lieu. Ne tape ni ton nom, ni ton adresse personnelle.</li><li>Lis les trois premiers résultats sans les ouvrir : titre, site indiqué, mention « Sponsorisé » éventuelle. Essaie de repérer une bibliothèque, une mairie ou un réseau public de bibliothèques. Tu n’as rien à acheter ni à remplir.</li><li>Ouvre le résultat qui te semble le plus pertinent. Vérifie le nom du site dans la barre d’adresse et le nom de la bibliothèque dans la page. Pour un lien simple comme <code>https://bibliotheque.example/horaires</code>, le nom du site est <code>bibliotheque.example</code>, entre <code>https://</code> et la barre qui suit. Cet exemple est fictif et n’est pas à ouvrir.</li><li>Sur papier, note le jour qui t’intéresse, l’horaire, le nom du site, la date de la page si elle est visible et la date de ta consultation. Vérifie que le jour et le lieu sont les bons. Une date introuvable se note « non indiquée », pas « aujourd’hui ».</li></ol>
+<h3>3. Défi sans la vidéo · 7 min</h3>
+<ol><li>Refais la recherche avec des mots différents, par exemple « nom de la bibliothèque + ouverture samedi ». Compare le résultat avec la page de départ. Le samedi est un exemple : choisis un jour utile pour toi.</li><li>Repère une information qui pourrait changer : vacances, jour férié, travaux ou fermeture ponctuelle. Cherche-la sur le site de la bibliothèque ou de la mairie. Si tu trouves une date, regarde bien l’année.</li><li>Imagine que deux pages indiquent des horaires différents : relève qui publie chacune, puis regarde si l’une traite d’une exception pour le jour choisi. Si tu ne peux pas trancher, écris « horaire à confirmer ».</li></ol>
+<h3>4. Auto-évaluation · 3 min</h3><p>Explique sans aide : « J’ai retenu cet horaire parce que la page est publiée par…, parle bien de…, et indique… ». Si tu as terminé tôt, recommence pour un autre jour jusqu’à avoir pratiqué au moins 20 minutes, hors vidéo.</p>
+<details id="corrige"><summary>Voir le corrigé et les signes de réussite</summary><ul><li>Ta recherche contient un lieu et une demande précise.</li><li>Tu as vérifié l’adresse du site et le nom de l’organisme dans la page. « Sponsorisé » signale une publicité, pas automatiquement une erreur ; <code>https://</code> ne prouve pas qu’une page dit vrai.</li><li>Le nom de la bibliothèque, le jour et l’année correspondent à ta question. La date de consultation ne remplace jamais la date de la page.</li><li>Tu peux expliquer pourquoi tu retiens ce résultat ou pourquoi l’horaire reste à confirmer.</li></ul></details></section>
+</main><footer><small>Formation pour débutants · fonctionne sans connexion · aucun suivi · voix de synthèse Piper, modèle français SIWIS.</small><br><small>Une connexion est utile seulement pour la recherche réelle proposée aux étapes 2 et 3.</small></footer>
+<script src="transcriptions.js"></script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+for (const s of MODULE_4_SCENES){const li=document.createElement('li'),b=document.createElement('b');b.textContent=s[0]+'. ';li.append(b,document.createTextNode(s[2]));by('transcription').append(li);}
+const steps=[
+ ['Tu veux connaître l’horaire d’une bibliothèque à Rouen. Quelle recherche est la plus précise ?',['Bibliothèque','Rouen bibliothèque horaires'],'Rouen bibliothèque horaires','Trois mots précisent le lieu, le sujet et l’information voulue.'],
+ ['Deux résultats s’affichent. Lequel examiner en premier ?',['Publicité : annuaire général','Bibliothèque du quartier : horaires et accès'],'Bibliothèque du quartier : horaires et accès','La bibliothèque peut publier ses propres horaires ; une publicité ne suffit pas pour décider.'],
+ ['Sur https://bibliotheque.example/horaires, quel est le nom du site ?',['bibliotheque.example','horaires'],'bibliotheque.example','Dans cet exemple, le nom se trouve entre https:// et la barre suivante.'],
+ ['Tu prépares une visite pour 2026. Laquelle correspond à ton lieu et à l’année ?',['Bibliothèque du quartier, horaires 2026','Bibliothèque d’une autre ville, horaires 2023'],'Bibliothèque du quartier, horaires 2026','Le lieu et l’année doivent correspondre à ta recherche.'],
+ ['Deux pages donnent des heures différentes pour samedi. Que fais-tu ?',['Choisir le premier résultat','Vérifier l’organisme, la date et les exceptions'],'Vérifier l’organisme, la date et les exceptions','En cas de doute, note « à confirmer ».']
+];
+let idx=0,last='';
+function render(moveFocus=false){
+ const pane=by('pane'),status=by('status');pane.replaceChildren();
+ if(idx===steps.length){status.textContent='Réussi ! Tu as vérifié les mots cherchés, le site, le lieu et la date.';const p=document.createElement('p');p.textContent=last;pane.append(p);if(moveFocus)by('restart').focus();return;}
+ const [hint,choices,correct,feedback]=steps[idx];
+ status.textContent='Étape '+(idx+1)+' sur '+steps.length+' : '+hint;
+ if(last){const prev=document.createElement('p');prev.textContent=last;pane.append(prev);}
+ const row=document.createElement('div');row.className='row';for(const choice of choices){const btn=document.createElement('button');btn.type='button';btn.textContent=choice;btn.addEventListener('click',()=>{if(choice!==correct){status.textContent='Essaie encore. '+hint+' Indice : '+feedback;return;}last=feedback;idx++;render(true);});row.append(btn);}pane.append(row);
+ if(moveFocus)row.querySelector('button').focus();
+}
+by('restart').addEventListener('click',()=>{idx=0;last='';render(true)});render();
+</script></body></html>

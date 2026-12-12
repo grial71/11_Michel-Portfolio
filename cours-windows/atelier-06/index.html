@@ -1,0 +1,52 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Mets une page en forme, enregistre-la puis crée un PDF."><link rel="canonical" href="https://www.lenumeriquevientavous.fr/cours-windows/atelier-06/"><title>Cours 6 · Word et PDF | Le Numérique vient à vous</title>
+<style>
+:root{color-scheme:light;--green:#164f41;--ink:#122d28;--paper:#fff;--line:#cbd9d1;--mint:#e0f3e8}*{box-sizing:border-box}body{margin:0;background:#f4f2e9;color:var(--ink);font:1.13rem/1.58 system-ui,sans-serif}
+header,main,footer{max-width:950px;margin:auto;padding:1.3rem}header p,.eyebrow{margin:0;font-size:.81rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.03;margin:.4rem 0 1rem}h2,h3{line-height:1.2}
+a{color:var(--green)}nav{display:flex;flex-wrap:wrap;gap:.65rem}nav a,button{padding:.68rem .95rem;border:1px solid var(--green);border-radius:.7rem;background:var(--paper);color:var(--green);font:inherit;font-weight:700;cursor:pointer}button:disabled{opacity:.52;cursor:not-allowed}button:hover:not(:disabled),nav a:hover{background:var(--mint)}:focus-visible{outline:3px solid #9a5a08;outline-offset:3px}
+section{margin-bottom:1.6rem;border:1px solid var(--line);border-radius:1rem;background:var(--paper);padding:clamp(1rem,3vw,2rem)}section p{max-width:70ch}video{display:block;width:100%;border-radius:.8rem;background:#122d28}
+.lab{margin-top:1rem;padding:1rem;border-radius:.85rem;background:#eef5f0}.lab [hidden]{display:none!important}.lab p{margin-top:.6rem}summary{cursor:pointer;font-weight:720;color:var(--green);margin:.7rem 0}details{margin:.65rem 0}
+kbd{display:inline-block;border:1px solid #9baa9d;border-bottom-width:3px;border-radius:.4rem;padding:0 .45rem;background:#fff;font-size:.87em}.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0}.status{border-left:4px solid var(--green);padding:.5rem .75rem;min-height:2.6rem;background:white}.badge{display:inline-block;background:var(--mint);border-radius:2rem;padding:.2rem .7rem;font-size:.88em;font-weight:750}.doc{background:#fff;margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:.7rem}.doc p{margin:.35rem 0}.doc .title{font-size:1.65rem;line-height:1.15;font-weight:800;color:var(--green);margin:.4rem 0 .75rem}.raw{white-space:pre-wrap;padding:.75rem;background:#f1f5f2;overflow-wrap:anywhere;border-radius:.5rem} @media print{video,button,nav,.lab{display:none!important}section{break-inside:avoid}body{font-size:11pt;background:#fff}}
+</style></head>
+<body><header><p><a href="../">← Tous les ateliers Windows</a></p><p><a href="Formation_Windows_Cours_06.zip" download>Télécharger ce cours pour travailler hors connexion</a></p><p>Le Numérique vient à vous · Initiation Windows</p><h1>Word et PDF</h1><p style="text-transform:none;letter-spacing:0;font-weight:500">Transforme un texte simple en une page claire, puis prépare une copie à partager.</p><nav aria-label="Sommaire"><a href="#video">Vidéo et leçon</a><a href="#exercices">Exercices</a><a href="#corrige">Corrigé</a></nav></header>
+<main>
+<section id="video"><span class="badge">Cours 6 · 23 min de pratique, hors vidéo</span><h2>De la page Word au PDF</h2><p><strong>Objectif :</strong> mettre en forme un titre et une liste, enregistrer le Word dans un dossier choisi, exporter le PDF et vérifier le résultat.</p>
+<video controls preload="metadata" playsinline aria-label="Vidéo guidée Word et PDF" src="media/06_Word_et_PDF.mp4"></video>
+<details><summary>Lire la leçon et la transcription</summary><ol id="transcription"></ol></details>
+<p><strong>Matériel :</strong> utilise Word pour ordinateur si tu y as déjà accès, sans rien acheter. La simulation ci-dessous fonctionne dans Chrome sans Word, ni compte, ni connexion. Si tu as déjà accès à Word pour le web ou à LibreOffice Writer, tu peux y refaire la mise en forme et l’export PDF ; les menus et le format du document modifiable peuvent différer. Word pour le web nécessite une connexion et un accès existant.</p>
+</section>
+<section id="exercices"><h2>À toi de pratiquer</h2>
+<h3>1. Simulation guidée dans Chrome · 5 min</h3><p>Lis la consigne au-dessus des boutons. Termine le parcours deux fois, dont une sans rouvrir la vidéo. Ici les boutons montrent le geste sans écrire sur ton ordinateur.</p>
+<div class="lab"><p id="stat" role="status" class="status"></p><div class="doc" aria-label="Aperçu de l’annonce"><p id="titre">Atelier numérique</p><div id="liste"><p>Samedi à 10 h</p><p>Salle de quartier</p><p>Inscription à l’accueil</p></div><p>Apporte ton ordinateur si tu en as un.</p></div>
+<div class="row"><button id="title" type="button">Style Titre</button><button id="list" type="button">Puces</button><button id="word" type="button">Enregistrer le Word</button><button id="pdf" type="button">Exporter le PDF</button><button id="check" type="button">Vérifier la page</button></div><button id="reset" type="button">Recommencer</button></div>
+<h3>2. Atelier sur ton PC · 8 min</h3><p>Ouvre un nouveau document dans ton traitement de texte et recopie ce texte fictif. Tu peux aussi <a href="texte-de-depart.txt" download>télécharger le texte de départ</a> et le copier.</p>
+<pre class="raw">Atelier numérique
+Samedi à 10 h
+Salle de quartier
+Inscription à l’accueil
+Apporte ton ordinateur si tu en as un.</pre>
+<ol><li>Sélectionne la première ligne et applique un style de titre dans <strong>Accueil → Styles</strong>. Si le style « Titre » n’apparaît pas, agrandis la galerie ou agrandis le texte et mets-le en gras ; garde les autres lignes en taille normale.</li><li>Sélectionne les trois lignes du milieu et mets-les en liste avec <strong>Accueil → Puces</strong>. La dernière phrase doit rester en dehors de la liste.</li><li>Enregistre le document modifiable comme <strong>Atelier-numerique.docx</strong> si tu utilises Word. Choisis un dossier que tu peux retrouver et note son nom. Avec LibreOffice, le document modifiable peut être enregistré en ODT.</li><li>Dans Word pour ordinateur, utilise <strong>Fichier → Exporter → Créer un document PDF/XPS</strong> si cette commande apparaît, ou <strong>Fichier → Enregistrer sous</strong> et choisis le type PDF. Crée <strong>Atelier-numerique.pdf</strong> dans le même dossier. Rouvre le PDF.</li></ol>
+<h3>3. Défi sans la vidéo · 7 min</h3><ol><li>Dans ton document modifiable, remplace « Samedi à 10 h » par « Dimanche à 11 h ». Ajoute une quatrième puce : « Durée : une heure ».</li><li>Enregistre une copie modifiable sous un autre nom, par exemple <strong>Atelier-numerique-v2.docx</strong>. Exporte-la sous <strong>Atelier-numerique-v2.pdf</strong>, sans écraser ton premier PDF.</li><li>Ouvre les deux PDF. Retrouve la date qui change et la puce ajoutée. Compare : les différences attendues prouvent que tu as exporté la bonne version.</li></ol>
+<h3>4. Vérification finale · 3 min</h3><p>Dans ton dossier, indique quel fichier tu modifies et lequel tu partages. Ouvre la deuxième version PDF et vérifie que le titre, les quatre puces et la dernière phrase tiennent sur une page, sans texte coupé. Si tu termines tôt, recommence avec une autre annonce jusqu’à avoir pratiqué au moins 20 minutes.</p>
+</section>
+<section id="corrige"><h2>Corrigé et pièges à éviter</h2><p><strong>Première version :</strong> le titre ressort ; les trois lignes du milieu ont chacune une puce ; la phrase « Apporte ton ordinateur si tu en as un » n’a pas de puce. Le document modifiable et le PDF coexistent.</p>
+<p><strong>Deuxième version :</strong> le PDF affiche « Dimanche à 11 h » et quatre puces ; le premier PDF affiche toujours « Samedi à 10 h » et trois puces. Pour corriger le PDF, repars du document Word, puis exporte à nouveau.</p><details><summary>Si le PDF déborde sur deux pages</summary><p>Rouvre le fichier Word. Retire les grandes lignes vides, vérifie que seul le titre est agrandi et regarde l’aperçu avant d’exporter à nouveau. Ne réduis pas le texte au point de le rendre illisible.</p></details>
+<details><summary>Si je ne trouve pas le PDF</summary><p>Reviens dans le dossier que tu as choisi et cherche le nom indiqué lors de l’export. Si tu ne vois pas les extensions, affiche les détails et regarde la colonne « Type », ou ouvre le fichier pour voir s’il démarre dans le lecteur PDF.</p></details></section>
+</main><footer><small>Support de démonstration Windows, sans compte ni connexion. Voix de synthèse : Piper, modèle français SIWIS.</small></footer>
+<script src="transcriptions.js"></script><script>
+const el=id=>document.getElementById(id);
+LESSON.forEach(row=>{const li=document.createElement('li'),b=document.createElement('strong');b.textContent=row[0]+' : ';li.append(b,document.createTextNode(row[2]));el('transcription').append(li)});
+const actions=['title','list','word','pdf','check'];
+const hints=['Étape 1 sur 5 : rends le titre plus visible.','Étape 2 sur 5 : transforme les trois lignes du milieu en liste.','Étape 3 sur 5 : garde le document modifiable.','Étape 4 sur 5 : crée une copie PDF pour la partager.','Étape 5 sur 5 : ouvre le PDF et vérifie sa présentation.'];
+let step=0;
+function reset(){step=0;el('titre').className='';el('liste').innerHTML='<p>Samedi à 10 h</p><p>Salle de quartier</p><p>Inscription à l’accueil</p>';el('stat').textContent=hints[0];}
+function act(id){
+ if(step===actions.length){el('stat').textContent='Parcours terminé. Tu peux recommencer ou pratiquer dans ton traitement de texte.';return}
+ if(id!==actions[step]){el('stat').textContent='Pas encore. '+hints[step];return}
+ if(id==='title')el('titre').className='title';
+ if(id==='list')el('liste').innerHTML='<ul><li>Samedi à 10 h</li><li>Salle de quartier</li><li>Inscription à l’accueil</li></ul>';
+ step++;el('stat').textContent=step===actions.length?'Réussi ! Tu as préparé le Word et son PDF. Aucun vrai fichier n’a été créé dans cette simulation.':(id==='word'?'Copie Word conservée dans la simulation. ':id==='pdf'?'PDF créé dans la simulation. ':'')+hints[step];
+}
+actions.forEach(id=>el(id).addEventListener('click',()=>act(id)));
+el('reset').addEventListener('click',()=>{reset();el('title').focus()});
+reset();
+</script></body></html>
