@@ -1,0 +1,14 @@
+LE NUMÉRIQUE VIENT À VOUS • Premiers pas sur l’ordinateur
+
+1. Sur Windows, clic droit sur le fichier ZIP, puis « Extraire tout ».
+2. Dans le dossier extrait, ouvre OUVRIR_LES_COURS.html avec Edge ou Chrome.
+3. Ne sépare pas la page du dossier « media » : les vidéos doivent rester avec elle.
+4. Regarde une leçon, puis pratique dans la page et dans Windows.
+   Aucun compte ni Internet requis après le téléchargement.
+
+Cours 1 : souris et dossiers.
+Cours 2 : copier-coller un texte.
+Le support propose une progression de quatre autres cours, pas encore réalisés.
+
+Voix de synthèse : Piper fr_FR-siwis-medium (modèle Rhasspy).
+Corpus SIWIS, CC BY 4.0 : https://datashare.is.ed.ac.uk/handle/10283/2353
