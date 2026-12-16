@@ -17,4 +17,4 @@ Recadrages et compression WebP en local. Fond uni sous la photo d’accueil. Les
 Captures de leur en-tête public, réalisées le 20 novembre 2026 dans Edge, 960 × 610 puis redimensionnées à 768 × 488. Images réservées à la présentation de ces réalisations, sous réserve des droits existants sur les contenus des sites. Elles ne relèvent pas de la licence Unsplash.
 
 - [Les Serveurs de Jérusalem — LSJ Bénin](https://grial71.github.io/serveurs-jerusalem-benin-app/), fichier `realisation-lsj.webp`, 25 812 octets.
-- [Fashion Larissa](https://grial71.github.io/fashion-larissa/), fichier `realisation-fashion-larissa.webp`, 29 912 octets.
+- [Dannany Design](https://dannanydesign.com/), fichier `realisation-dannany-design.webp`, 41034 octets. Logo officiel présenté sur un fond uni, sans modification du dessin.

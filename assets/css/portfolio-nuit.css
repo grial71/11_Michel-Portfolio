@@ -99,7 +99,7 @@ body.nuit-numerique {background:var(--nuit-profond);color:var(--nuit-texte)}
 .nuit-numerique #realisations .project-visual {min-height:280px;background-color:#1a2652!important;background-size:cover!important;background-position:center!important}
 .nuit-numerique #realisations .immersive-project-preview {min-width:0;width:100%;aspect-ratio:auto}
 .nuit-numerique #realisations .project-card-lsj .project-visual {background-image:url("../images/realisation-lsj.webp")!important}
-.nuit-numerique #realisations .project-card-fashion .project-visual {background-image:url("../images/realisation-fashion-larissa.webp")!important}
+.nuit-numerique #realisations .project-card-fashion .project-visual {background-image:url("../images/realisation-dannany-design.webp")!important}
 .nuit-numerique #realisations :is(.project-card-lsj,.project-card-fashion) .project-visual > :not(img) {visibility:hidden}
 .nuit-numerique #realisations :is(.project-visual > img,.project-visual > picture) {width:100%;height:100%;object-fit:cover}
 .nuit-numerique #realisations .project-body {align-self:center;padding:clamp(1.2rem,3vw,2.6rem);min-width:0}
