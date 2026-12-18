@@ -274,6 +274,29 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
   #accueil .accueil-clip-toggle[hidden]{display:none}
   #accueil .accueil-clip-toggle:focus-visible,#accueil .accueil-clip-caption a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 </style>
+<style id="dedicaces-video-styles">
+#dedicaces-video{padding:0 0 3rem;scroll-margin-top:100px}
+#dedicaces-video .dcv-shell{position:relative;isolation:isolate;overflow:hidden;border:1px solid #e6d6ef;border-radius:26px;background:#fff9f6;box-shadow:0 14px 36px #38235218}
+#dedicaces-video .dcv-film{position:absolute;inset:0 0 0 36%;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#ecabaf,#936eb2 50%,#34203d);z-index:-1}
+#dedicaces-video .dcv-film video{width:100%;height:100%;object-fit:cover;object-position:58% 55%;opacity:1;display:block}
+#dedicaces-video .dcv-film::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#fff9f6 0%,rgba(255,249,246,.68) 18%,rgba(255,249,246,.10) 43%,rgba(32,14,44,.03) 100%)}
+#dedicaces-video .dcv-copy{box-sizing:border-box;position:relative;width:min(56%,580px);padding:clamp(1.35rem,4vw,3rem);background:linear-gradient(90deg,#fff9f6 78%,rgba(255,249,246,.92) 91%,transparent 100%);color:#322340}
+#dedicaces-video .dcv-kicker{display:inline-block;margin:0 0 .65rem;padding:.29rem .72rem;border-radius:20px;background:#f0dff8;color:#482959;font-weight:700;font-size:.84rem;letter-spacing:.04em}
+#dedicaces-video h2{color:#2c193f;font:700 clamp(2rem,4.2vw,3.55rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:0 0 1rem}
+#dedicaces-video h2 em{color:#71458b;font-weight:500}
+#dedicaces-video .dcv-copy p:not(.dcv-kicker){color:#43324d;margin:.65rem 0;max-width:38ch;line-height:1.55}
+#dedicaces-video .dcv-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.25rem}
+#dedicaces-video .dcv-actions a{display:inline-flex;align-items:center;text-decoration:none;padding:.67rem .9rem;border-radius:12px;border:1px solid #6d4b80;color:#412953;background:#fffafd;font-weight:700}
+#dedicaces-video .dcv-actions .dcv-contact{background:#4b2d62;border-color:#4b2d62;color:#fff}
+#dedicaces-video .dcv-actions a:hover,#dedicaces-video .dcv-toggle:hover{box-shadow:0 0 0 2px #bf8ad3}
+#dedicaces-video .dcv-actions a:focus-visible,#dedicaces-video .dcv-toggle:focus-visible,#dedicaces-video .dcv-credit a:focus-visible{outline:3px solid #7341a1;outline-offset:3px}
+#dedicaces-video .dcv-toggle{display:block;position:absolute;right:1rem;bottom:1rem;border:1px solid #e7d4ee;border-radius:10px;padding:.42rem .65rem;background:#fff9f6;color:#352444;font:600 .85rem/1.35 system-ui,sans-serif;cursor:pointer}
+#dedicaces-video .dcv-toggle[hidden]{display:none}
+#dedicaces-video .dcv-credit{margin:.65rem .15rem 0;color:#594762;font-size:.86rem}
+#dedicaces-video .dcv-credit a{color:#5d3980;text-decoration:underline}
+@media(max-width:730px){#dedicaces-video .dcv-film{position:relative;inset:auto;aspect-ratio:16/8;z-index:auto}#dedicaces-video .dcv-film::after{background:linear-gradient(0deg,#fff9f6 0%,rgba(255,249,246,.05) 22%,transparent 80%)}#dedicaces-video .dcv-copy{width:100%;background:#fff9f6}#dedicaces-video .dcv-toggle{bottom:auto;top:.7rem;right:.7rem}}
+@media(prefers-reduced-motion:reduce){#dedicaces-video .dcv-film video{display:none}}
+</style>
 </head>
 <body class="premium-v3 premium-accueil nuit-numerique">
 <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -726,6 +749,67 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
 </div>
 </div>
 </section>
+<!-- Dédicaces vidéo : ajout autonome, aucune modification du reste de l’accueil -->
+<section id="dedicaces-video" aria-labelledby="dcv-heading">
+<div class="container">
+  <div class="dcv-shell">
+    <div class="dcv-film" aria-hidden="true">
+      <video id="dcv-video" muted loop playsinline preload="none" data-src="https://videos.pexels.com/video-files/13968826/13968826-hd_1920_1080_24fps.mp4"></video>
+    </div>
+    <div class="dcv-copy">
+      <p class="dcv-kicker">Dédicaces vidéo</p>
+      <h2 id="dcv-heading">Une chanson,<br><em>un souvenir</em></h2>
+      <p>Quel morceau vous ramène à un bal, à un trajet en voiture ou à une première danse ? Proposez un titre. Pour un anniversaire, une déclaration ou un merci, imaginons une courte dédicace vidéo à offrir.</p>
+      <p>Écrivez-moi en privé. Vous voyez le montage avant toute diffusion. Il peut rester un cadeau privé ; une diffusion publique se fait uniquement avec l’accord des personnes reconnaissables.</p>
+      <div class="dcv-actions">
+        <a class="dcv-contact" href="#contact">Proposer une dédicace en privé</a>
+        <a href="https://www.tiktok.com/@mickael8881/video/7720622198674689302" target="_blank" rel="noopener noreferrer">Voir l’exemple : Voyage, voyage ↗</a>
+      </div>
+    </div>
+    <button id="dcv-toggle" class="dcv-toggle" type="button" aria-controls="dcv-video" hidden>Lire le fond vidéo</button>
+  </div>
+  <p class="dcv-credit">Vidéo d’illustration : <a href="https://www.pexels.com/video/hands-on-dj-mixer-13968826/" target="_blank" rel="noopener noreferrer">Cameron Gawn / Pexels</a></p>
+</div>
+<script id="dedicaces-video-script">
+(() => {
+  const section = document.getElementById('dedicaces-video');
+  const video = document.getElementById('dcv-video');
+  const button = document.getElementById('dcv-toggle');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, pausedByVisitor = false, failed = false;
+  function showState() {
+    button.hidden = motion.matches || failed;
+    button.textContent = video.paused ? 'Lire le fond vidéo' : 'Mettre le fond vidéo en pause';
+  }
+  function play() {
+    if (failed || motion.matches || pausedByVisitor || !visible) return;
+    if (!video.getAttribute('src')) video.src = video.dataset.src;
+    video.muted = true;
+    const pending = video.play();
+    if (pending) pending.catch(showState);
+  }
+  function sync() {
+    if (motion.matches || pausedByVisitor || !visible) video.pause();
+    else play();
+    showState();
+  }
+  video.addEventListener('play', showState);
+  video.addEventListener('pause', showState);
+  video.addEventListener('error', () => { failed = true; showState(); });
+  button.addEventListener('click', () => {
+    pausedByVisitor = !video.paused;
+    if (!pausedByVisitor) visible = true;
+    sync();
+  });
+  if (motion.addEventListener) motion.addEventListener('change', sync);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }, {threshold: .10}).observe(section);
+  } else { visible = true; sync(); }
+  showState();
+})();
+</script>
+</section>
+
 <section aria-labelledby="handicap-title" id="handicap">
 <div class="container">
 <div class="section-head">
