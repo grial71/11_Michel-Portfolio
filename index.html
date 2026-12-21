@@ -297,7 +297,7 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
 @media(max-width:730px){#dedicaces-video .dcv-film{position:relative;inset:auto;aspect-ratio:16/8;z-index:auto}#dedicaces-video .dcv-film::after{background:linear-gradient(0deg,#fff9f6 0%,rgba(255,249,246,.05) 22%,transparent 80%)}#dedicaces-video .dcv-copy{width:100%;background:#fff9f6}#dedicaces-video .dcv-toggle{bottom:auto;top:.7rem;right:.7rem}}
 @media(prefers-reduced-motion:reduce){#dedicaces-video .dcv-film video{display:none}}
 </style>
-<link rel="stylesheet" href="assets/css/accueil-orientation.css?v=20261221"/>
+<link rel="stylesheet" href="assets/css/accueil-orientation.css?v=20261221b"/>
 </head>
 <body class="premium-v3 premium-accueil nuit-numerique">
 <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -371,9 +371,9 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
 <div class="container">
 <h2 id="decouvrir-titre">Que cherchez-vous ?</h2>
 <div class="orientation-grid">
-<article id="choisir-apprendre"><h3>Apprendre le numérique</h3><p>Des exercices concrets, à votre rythme.</p><a href="formations.html">Ateliers et formations</a><a href="#openai-academy">Découvrir l’IA</a><a href="#securite-numerique">Conseils de sécurité</a></article>
-<article><h3>Présenter mon commerce</h3><p>Des vidéos et des exemples de réalisations à Rouen.</p><a href="pro/#decouvrir-activite">Faire découvrir mon activité</a><a href="#interviews">Voir les interviews</a></article>
-<article><h3>Aménager un espace</h3><p>Se projeter dans un studio ou un local avec les moyens dont on dispose.</p><a href="aide-amenagement-rouen.html">Voir le studio avant/après</a></article>
+<article id="choisir-apprendre"><div class="orientation-film"><video muted playsinline preload="none" width="640" height="360" poster="assets/images/accueil-apprendre-clavier.webp" aria-label="aperçu d’un atelier numérique"><source src="assets/videos/orientation/apprendre.webm" type="video/webm"></video><button type="button" class="orientation-film-play" aria-label="Lire : aperçu d’un atelier numérique">▶ <span>Voir l’aperçu</span></button></div><h3>Apprendre le numérique</h3><p>Des exercices concrets, à votre rythme.</p><a href="formations.html">Ateliers et formations</a><a href="#openai-academy">Découvrir l’IA</a><a href="#securite-numerique">Conseils de sécurité</a></article>
+<article><div class="orientation-film"><video muted playsinline preload="none" width="640" height="360" poster="assets/images/realisation-dannany-design.webp" aria-label="vue animée de la réalisation Dannany Design"><source src="assets/videos/orientation/savoir-faire.webm" type="video/webm"></video><button type="button" class="orientation-film-play" aria-label="Lire : vue animée de la réalisation Dannany Design">▶ <span>Voir l’aperçu</span></button></div><h3>Présenter mon commerce</h3><p>Des vidéos et des exemples de réalisations à Rouen.</p><a href="pro/#decouvrir-activite">Faire découvrir mon activité</a><a href="#interviews">Voir les interviews</a></article>
+<article><div class="orientation-film"><video muted playsinline preload="none" width="640" height="360" poster="assets/images/studio-poster-orientation.webp" aria-label="comparaison avant et après d’un studio fictif"><source src="assets/videos/orientation/amenager.webm" type="video/webm"></video><button type="button" class="orientation-film-play" aria-label="Lire : comparaison avant et après d’un studio fictif">▶ <span>Voir l’aperçu</span></button></div><h3>Aménager un espace</h3><p>Se projeter dans un studio ou un local avec les moyens dont on dispose.</p><a href="aide-amenagement-rouen.html">Voir le studio avant/après</a></article>
 </div>
 <details class="orientation-more"><summary>Explorer les livres, événements et autres projets</summary><div>
 <a href="#mon-livre">Mes livres</a><a href="bibliotheque.html">Bibliothèque</a><a href="#communaute">Communauté</a><a href="artistes.html">Artistes</a><a href="#services">Services numériques</a><a href="#collaborations">Collaborations</a><a href="#communication">Communication</a><a href="#agenda">Événements à venir</a><a href="evenements.html">Archives des événements</a><a href="#realisations">Projets et réalisations</a><a href="#partenariat-voyage">Partenariat voyage</a><a href="emploi-installation-malaga.html">Emploi et installation</a>
@@ -1417,5 +1417,6 @@ nav .global-language-switcher{position:static!important;inset:auto!important;z-i
   syncLabel();
 })();
 </script>
+<script defer src="assets/js/orientation-films.js"></script>
 </body>
 </html>

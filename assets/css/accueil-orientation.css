@@ -38,3 +38,9 @@
 .aide-espace .aide-block{padding:1.35rem 0}
 .aide-espace footer{border-top:1px solid #ded5cb;padding:1rem 0 4.5rem;margin-top:1rem}
 @media(max-width:720px){.aide-espace .aide-hero,.aide-espace .aide-grid{grid-template-columns:minmax(0,1fr)}}
+.orientation-film{position:relative;overflow:hidden;border-radius:10px;background:#433f3a;margin:0 0 .85rem}
+.orientation-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.orientation-film-play{position:absolute;bottom:.4rem;left:.4rem;padding:.45rem .65rem;min-height:44px;background:#231f26;color:#fff;border:1px solid #fff9;border-radius:8px;font:700 .82rem system-ui;cursor:pointer}
+.aide-motion{margin-top:.65rem}
+.aide-motion summary{cursor:pointer;color:#713d2d;font-weight:700}
+.aide-motion video{display:block;width:min(100%,290px);height:auto;margin:.65rem auto 0;background:#f5f0e9;border-radius:10px}
